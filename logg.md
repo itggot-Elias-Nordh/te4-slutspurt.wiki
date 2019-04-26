@@ -11,4 +11,4 @@ Jag har lärt mig hur man kallar med variablar när man instansierar i C# vilket
 
 Jag fattar typ men inte helt och hållet hur Get och Set funkar.
 
-Jag vill lära mig mer allmänt om c#.
+Jag vill lära mig mer allmänt om C#.
