@@ -13,8 +13,6 @@ Jag fattar typ men inte helt och hållet hur Get och Set funkar.
 
 Jag vill lära mig mer allmänt om C#.
 
-
-
 ## 02-05-2019
 
 Har nu blivit färdig med att bygga tree structuren och har även gjort en metod så att man kan kolla om ett tal finns i tree.
